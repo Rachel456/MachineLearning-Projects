@@ -1,1 +1,36 @@
 
+# TASK 3: Handwritten Character Recognition
+
+## Project Overview
+This project focuses on recognizing handwritten digits and characters using deep learning techniques. It implements Convolutional Neural Networks (CNN) for digit recognition and Convolutional Recurrent Neural Networks (CRNN) for character sequence recognition.
+
+## Objective
+To develop deep learning models capable of identifying handwritten digits, alphabets, and character sequences from image data.
+
+## Dataset
+- **MNIST:** Handwritten digit dataset (0–9).
+- **EMNIST:** Extended MNIST dataset containing handwritten letters and digits.
+
+## Models Implemented
+- **CNN:** For handwritten digit recognition using MNIST.
+- **CRNN:** Combines CNN and recurrent neural networks for handwritten character sequence recognition using EMNIST.
+
+## Technologies Used
+- Python
+- TensorFlow / Keras
+- NumPy
+- Matplotlib
+- OpenCV
+
+## Project Files
+- `CNN_MNIST.ipynb` – CNN-based handwritten digit recognition.
+- `CRNN_EMNIST.ipynb` – CRNN-based handwritten character recognition.
+
+## Key Features
+- Handwritten digit and character classification.
+- Image preprocessing and deep learning.
+- CNN-based feature extraction.
+- Sequence modeling using recurrent neural networks.
+
+## Outcome
+The project demonstrates the application of deep learning and sequence modeling techniques for handwritten digit and character recognition.
